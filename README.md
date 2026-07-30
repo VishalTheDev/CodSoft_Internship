@@ -86,8 +86,3 @@ https://vishalthedev.github.io/CodSoft_Internship/Level1_Task3/
 
 https://github.com/VishalTheDev
 
----
-
-# 🌐 Main Live Website
-
-https://vishalthedev.github.io/CodSoft_Internship/
