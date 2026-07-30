@@ -18,7 +18,7 @@ This repository contains all the tasks completed during the **CodSoft Web Develo
 
 🌐 **Live Project**
 
-https://yourusername.github.io/CodSoft_Internship/Level1_Task1/
+https://vishalthedev.github.io/CodSoft_Internship/Level1_Task1/
 
 ---
 
@@ -32,7 +32,7 @@ https://yourusername.github.io/CodSoft_Internship/Level1_Task1/
 
 🌐 **Live Project**
 
-https://yourusername.github.io/CodSoft_Internship/Level1_Task2/
+https://vishalthedev.github.io/CodSoft_Internship/Level1_Task2/
 
 ---
 
@@ -46,13 +46,10 @@ https://yourusername.github.io/CodSoft_Internship/Level1_Task2/
 
 🌐 **Live Project**
 
-https://yourusername.github.io/CodSoft_Internship/Level1_Task3/
+https://vishalthedev.github.io/CodSoft_Internship/Level1_Task3/
 
 ---
 
-## ✅ Level 2
-
-### 🔹 Task 1 - Job Board Website *(In Progress)*
 
 **Technologies Used**
 
@@ -61,11 +58,6 @@ https://yourusername.github.io/CodSoft_Internship/Level1_Task3/
 - Express.js
 - MongoDB
 
-🌐 **Live Project**
-
-Coming Soon...
-
----
 
 # 💻 Technologies Used
 
@@ -98,4 +90,4 @@ https://github.com/VishalTheDev
 
 # 🌐 Main Live Website
 
-https://yourusername.github.io/CodSoft_Internship/
+https://vishalthedev.github.io/CodSoft_Internship/
